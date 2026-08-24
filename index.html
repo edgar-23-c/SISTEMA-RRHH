@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Recursos Humanos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+    <div id="login">
+
+        <div class="login-box">
+
+            <div class="logo">🏢</div>
+
+            <h1>Sistema RRHH</h1>
+            <p>Inicio de sesión</p>
+
+            <form id="loginForm">
+
+                <label>Usuario</label>
+
+                <input
+                    type="text"
+                    id="usuario"
+                    placeholder="Usuario"
+                    required
+                >
+
+                <label>Contraseña</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Contraseña"
+                    required
+                >
+
+                <button type="submit">
+                    🔐 Iniciar sesión
+                </button>
+
+                <p id="errorLogin"></p>
+
+            </form>
+
+            <div class="demo">
+                <strong>Usuario de prueba</strong>
+                <p>Usuario: admin</p>
+                <p>Contraseña: 1234</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SISTEMA -->
+
+    <div id="sistema" class="oculto">
+
+        <header>
+
+            <div>
+                <h1>🏢 Sistema de Recursos Humanos</h1>
+                <p>Administración del personal</p>
+            </div>
+
+            <div class="usuario">
+
+                <span id="usuarioNombre">
+                    Administrador
+                </span>
+
+                <button
+                    id="cerrarSesion"
+                    class="salir"
+                >
+                    🚪 Salir
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <div class="layout">
+
+            <!-- MENÚ -->
+
+            <nav>
+
+                <h2>MENÚ</h2>
+
+                <button onclick="inicio()">
+                    🏠 Inicio
+                </button>
+
+                <button onclick="empleados()">
+                    👨‍💼 Empleados
+                </button>
+
+                <button onclick="asistencia()">
+                    🕐 Asistencia
+                </button>
+
+                <button onclick="vacaciones()">
+                    🌴 Vacaciones
+                </button>
+
+                <button onclick="reportes()">
+                    📊 Reportes
+                </button>
+
+            </nav>
+
+
+            <!-- CONTENIDO -->
+
+            <main id="contenido">
+
+                <h2>
+                    Bienvenido al Sistema de Recursos Humanos
+                </h2>
+
+                <p>
+                    Selecciona una opción del menú.
+                </p>
+
+                <div class="cards">
+
+                    <div class="card">
+                        <span>👨‍💼</span>
+                        <h3>Empleados</h3>
+                        <p>Administración del personal.</p>
+                    </div>
+
+                    <div class="card">
+                        <span>🕐</span>
+                        <h3>Asistencia</h3>
+                        <p>Control de entradas y salidas.</p>
+                    </div>
+
+                    <div class="card">
+                        <span>🌴</span>
+                        <h3>Vacaciones</h3>
+                        <p>Gestión de vacaciones.</p>
+                    </div>
+
+                    <div class="card">
+                        <span>📊</span>
+                        <h3>Reportes</h3>
+                        <p>Estadísticas del sistema.</p>
+                    </div>
+
+                </div>
+
+            </main>
+
+        </div>
+
+
+        <footer>
+            Sistema de Recursos Humanos © 2026
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html> 
